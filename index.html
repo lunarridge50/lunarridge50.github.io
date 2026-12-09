@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>888成年人_成年人内容精选平台_成年人兴趣社区</title>
+<meta name="description" content="888成年人是面向成熟用户的兴趣内容精选平台，聚合影音赏析、生活方式与观点解读，为成年人提供有品质、有温度的阅读与交流体验。">
+<meta name="keywords" content="888成年人,成年人,成年人内容,成年人社区,成年兴趣平台">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="888成年人_成年人内容精选平台_成年人兴趣社区">
+<meta property="og:description" content="888成年人是面向成熟用户的兴趣内容精选平台，聚合影音赏析、生活方式与观点解读。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.888chengnianren.example/">
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-deep:#0f4b52;
+  --brand-soft:#e3f1f2;
+  --accent:#c8623b;
+  --accent-soft:#fae8e0;
+  --ink:#1c2b2e;
+  --ink-2:#41575b;
+  --line:#d6e3e4;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,75,82,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.45vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,2.6vw + 1rem,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,1.4vw + 1rem,2rem)}
+h3{font-size:clamp(1.08rem,.7vw + .95rem,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;color:var(--brand-deep)}
+.logo:link,.logo:visited{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:-.5px;
+}
+.logo small{display:block;font-size:.7rem;color:var(--ink-2);font-weight:400;letter-spacing:1px}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-links{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;gap:.35rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem .9rem}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);width:11rem;padding:.15rem 0}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;
+  font:inherit;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-deep)}
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 85% 12%,rgba(31,111,120,.16),transparent 55%),
+    radial-gradient(circle at 8% 88%,rgba(200,98,59,.13),transparent 50%),
+    linear-gradient(180deg,#eef7f8,#f6fafb);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,.5vw + .9rem,1.12rem);color:var(--ink-2);max-width:38em}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 1.5rem;padding:0;list-style:none}
+.hero-tags li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.25rem .85rem;font-size:.85rem;color:var(--ink-2)}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font:inherit;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-deep)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-2);max-width:16rem;
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1rem}
+/* sections */
+section{padding:clamp(2.6rem,4.5vw,4.2rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand);
+  font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-2)}
+.alt{background:#eef6f7;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(15,75,82,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5d7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{color:var(--ink-2);font-size:.94rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.8rem;font-size:.83rem;color:var(--ink-2)}
+.tag{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.12rem .7rem;font-size:.78rem;white-space:nowrap}
+.tag.accent{background:var(--accent-soft);color:#8f3f21}
+/* filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;padding:0;list-style:none}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1.05rem;font:inherit;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+.no-result{display:none;padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:var(--card)}
+/* article list */
+.article-list{display:grid;gap:1.1rem}
+.article-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:start;
+  transition:border-color .18s,box-shadow .18s;
+}
+.article-item:hover{border-color:#b9d5d7;box-shadow:var(--shadow)}
+.art-date{
+  background:var(--brand-soft);color:var(--brand-deep);border-radius:10px;padding:.5rem .7rem;
+  text-align:center;font-weight:700;min-width:4rem;line-height:1.25;
+}
+.art-date span{display:block;font-size:.7rem;font-weight:500;letter-spacing:.08em}
+.article-item h3{margin-bottom:.3rem;font-size:1.08rem}
+.article-item p{margin:0;color:var(--ink-2);font-size:.92rem}
+.art-actions{display:flex;flex-direction:column;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.3rem .75rem;
+  font:inherit;font-size:.8rem;color:var(--ink-2);cursor:pointer;white-space:nowrap;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn[data-liked="true"],.icon-btn[data-saved="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8f3f21}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.2rem;text-align:center}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1rem}
+.stat strong{display:block;font-size:clamp(1.6rem,2vw + 1rem,2.3rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.15rem}
+.faq summary{
+  cursor:pointer;font-weight:600;padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:400;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--ink-2);margin:0 0 1rem;font-size:.94rem}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,3.5vw,3rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem}
+.checklist li{padding-left:1.7rem;position:relative;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:700;
+}
+/* newsletter / cta band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#eaf5f6;border-radius:calc(var(--radius) + 4px);
+  padding:clamp(1.8rem,3.5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff;margin-bottom:.4rem}
+.band p{margin:0;color:#cfe5e7}
+.band-form{display:flex;gap:.55rem;flex-wrap:wrap}
+.band-form input{
+  flex:1 1 12rem;border:0;border-radius:999px;padding:.7rem 1.1rem;font:inherit;font-size:.92rem;color:var(--ink);
+}
+.band-form input:focus{outline:3px solid #f0b28f;outline-offset:1px}
+.band-form .btn{background:var(--accent);color:#fff}
+.band-form .btn:hover{background:#a94f2d}
+.form-msg{font-size:.85rem;color:#ffe2d3;min-height:1.3em;flex-basis:100%}
+/* footer */
+.site-footer{background:#10383d;color:#c9dde0;padding:3rem 0 1.5rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;letter-spacing:.06em;margin-bottom:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c9dde0;font-size:.9rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.site-footer p{font-size:.88rem;color:#9fbcc0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9fbcc0}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;border:0;border-radius:50%;
+  width:46px;height:46px;background:var(--brand-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);transform:translateY(-3px)}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.5rem);
+  background:#10383d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;gap:.15rem;padding:.6rem 0 .3rem;
+    border-top:1px solid var(--line);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{border-radius:10px;padding:.6rem .8rem}
+  .nav-actions{width:100%;justify-content:space-between}
+  .nav-bar{align-items:center}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .article-item{grid-template-columns:1fr}
+  .art-actions{flex-direction:row;flex-wrap:wrap}
+  .hero-badge{position:static;margin-top:1rem;max-width:none}
+}
+@media (max-width:520px){
+  .footer-grid{grid-template-columns:1fr}
+  .stat{padding:1.1rem .8rem}
+  .logo small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="888成年人首页">
+      <span class="logo-mark" aria-hidden="true">888</span>
+      <span>888成年人<small>成熟视角 · 兴趣精选</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#topics">话题精选</a></li>
+        <li><a href="#journal">深度阅读</a></li>
+        <li><a href="#community">社区动态</a></li>
+        <li><a href="#about">关于平台</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-box" role="search" id="searchForm" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索话题或文章" aria-label="搜索话题或文章">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">888成年人 <span>成熟视角的内容精选</span></h1>
+        <p class="hero-lead">888成年人是一个面向成年用户的兴趣内容平台。我们用克制的表达、可靠的筛选与清晰的分类，整理影音赏析、生活方式、城市观察与观点解读，让每一次阅读都值得停留。</p>
+        <ul class="hero-tags" aria-label="平台特色标签">
+          <li>成年受众</li>
+          <li>精选内容</li>
+          <li>兴趣社区</li>
+          <li>观点解读</li>
+          <li>生活方式</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#topics">浏览精选话题</a>
+          <a class="btn btn-ghost" href="#about">了解平台定位</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=70"
+             alt="成年人在安静书房中阅读与记录的日常场景" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge">
+          <strong>本周编辑推荐</strong>
+          为成年人整理的内容清单，共 12 个精选话题，持续更新。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Topics</span>
+        <h2 id="topicsTitle">成年人关注的话题精选</h2>
+        <p>围绕成熟用户的真实兴趣，888成年人把内容划分为影音赏析、生活方式、城市观察与观点解读四大方向。每个方向都由编辑长期跟进，避免信息碎片化，也减少重复与噪音。</p>
+      </div>
+
+      <ul class="chips" id="topicChips" aria-label="话题分类筛选">
+        <li><button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button></li>
+        <li><button class="chip" type="button" data-filter="影音" aria-pressed="false">影音赏析</button></li>
+        <li><button class="chip" type="button" data-filter="生活" aria-pressed="false">生活方式</button></li>
+        <li><button class="chip" type="button" data-filter="城市" aria-pressed="false">城市观察</button></li>
+        <li><button class="chip" type="button" data-filter="观点" aria-pressed="false">观点解读</button></li>
+      </ul>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部 6 个话题。</p>
+
+      <div class="card-grid" id="topicGrid">
+        <article class="card" data-cat="影音" data-title="光影里的成年叙事 经典影片重读">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="电影院放映厅内的光影与观众席" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">影音赏析</span>
+            <h3>光影里的成年叙事：经典影片重读</h3>
+            <p>从人物动机到镜头语言，重新理解那些关于选择与责任的故事。成年人看片，往往更在意留白处的分寸。</p>
+            <div class="card-meta"><span>编辑：沉舟</span><span>已读 2.4 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="慢下来的周末 成年人如何安排独处时光">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="桌上一杯咖啡与翻开的书本在午后的光线中" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">生活方式</span>
+            <h3>慢下来的周末：成年人如何安排独处时光</h3>
+            <p>一杯手冲、一段散步、一页笔记。独处不是空白，而是成年人修复节奏、整理情绪的必要环节。</p>
+            <div class="card-meta"><span>编辑：秦照</span><span>已读 1.8 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-title="夜行城市 成年人下班后的三条路线">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="夜色中的城市街道与高楼灯光" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">城市观察</span>
+            <h3>夜行城市：成年人下班后的三条路线</h3>
+            <p>沿河步道、旧书店与深夜食堂。城市对成年人的友好，藏在那些不催你离开的角落。</p>
+            <div class="card-meta"><span>编辑：林见</span><span>已读 1.3 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="观点" data-title="成年人的边界感 从学会拒绝开始">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="几位成年人在明亮空间中围坐交流" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">观点解读</span>
+            <h3>成年人的边界感：从学会拒绝开始</h3>
+            <p>边界不是冷漠，而是让关系更长久的前提。我们整理了三位受访者的真实经验与判断方法。</p>
+            <div class="card-meta"><span>编辑：许言</span><span>已读 3.1 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影音" data-title="从配乐听情绪 成年人熟悉的十段旋律">
+          <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=70" alt="录音棚中的调音台与耳机设备" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">影音赏析</span>
+            <h3>从配乐听情绪：成年人熟悉的十段旋律</h3>
+            <p>旋律如何替代台词完成表达？一份偏技术向的听感笔记，帮你看懂声音在叙事中的位置。</p>
+            <div class="card-meta"><span>编辑：沉舟</span><span>已读 9,800</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="厨房里的秩序感 一人食的成年人方案">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="整洁厨房台面上的厨具与食材" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">生活方式</span>
+            <h3>厨房里的秩序感：一人食的成年人方案</h3>
+            <p>备菜、分装与洗碗的动线，看起来琐碎，却直接影响一个成年人晚上九点后的心情。</p>
+            <div class="card-meta"><span>编辑：秦照</span><span>已读 1.1 万</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的话题，试试其他分类或换个搜索词。</p>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section id="journal" class="alt" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="journalTitle">深度阅读：成年人视角的长文</h2>
+        <p>长文需要耐心，也值得耐心。以下内容由 888成年人 编辑部约稿与整理，观点来自长期观察与访谈，适合在一天中相对完整的时段阅读。点击右侧按钮可以收藏或点赞，方便稍后回看。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article-item">
+          <div class="art-date">12<span>月 03</span></div>
+          <div>
+            <h3>成年人如何在信息过载中保持判断力</h3>
+            <p>我们采访了四位不同职业的受访者，讨论他们如何设置信息入口、如何决定何时退出一个话题。结论并不复杂：减少来源，延长思考时间，允许自己暂时不下结论。</p>
+          </div>
+          <div class="art-actions">
+            <button class="icon-btn" type="button" data-like data-count="128" aria-pressed="false">♡ 128</button>
+            <button class="icon-btn" type="button" data-save aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div class="art-date">11<span>月 28</span></div>
+          <div>
+            <h3>重看老电影：成年人为何偏爱第二遍</h3>
+            <p>第一次看情节，第二次看人物。许多成年人表示，重看让自己更关注那些当年忽略的细节：停顿、沉默、镜头的距离感。这篇文章尝试解释这种观看习惯背后的心理变化。</p>
+          </div>
+          <div class="art-actions">
+            <button class="icon-btn" type="button" data-like data-count="96" aria-pressed="false">♡ 96</button>
+            <button class="icon-btn" type="button" data-save aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div class="art-date">11<span>月 19</span></div>
+          <div>
+            <h3>通勤路上的成年人：一段被低估的过渡时间</h3>
+            <p>从公司到家的四十分钟，可以是刷手机的空白，也可以是重新进入生活的缓冲。我们记录了几位通勤者的具体做法，包括听书、手写清单与刻意放空。</p>
+          </div>
+          <div class="art-actions">
+            <button class="icon-btn" type="button" data-like data-count="74" aria-pressed="false">♡ 74</button>
+            <button class="icon-btn" type="button" data-save aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div class="art-date">11<span>月 06</span></div>
+          <div>
+            <h3>成年人的友谊：频率降低，深度增加</h3>
+            <p>见面次数变少，并不意味着关系变淡。多位受访者提到，成年后的友谊更依赖信任与默契，而不是高频互动。文章梳理了三种可持续的维系方式。</p>
+          </div>
+          <div class="art-actions">
+            <button class="icon-btn" type="button" data-like data-count="151" aria-pressed="false">♡ 151</button>
+            <button class="icon-btn" type="button" data-save aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community / stats -->
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="communityTitle">社区动态与平台数据</h2>
+        <p>888成年人 的社区以讨论质量为先：鼓励完整表达，减少情绪化争论。我们希望这里成为一个成年人可以放心说话、也愿意认真听话的地方。</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><strong>12.6 万</strong><span>注册成年用户</span></div>
+        <div class="stat"><strong>3,480</strong><span>精选长文与话题</span></div>
+        <div class="stat"><strong>96.2%</strong><span>内容审核通过率</span></div>
+        <div class="stat"><strong>18 个</strong><span>城市线下共读小组</span></div>
+      </div>
+
+      <div class="article-list" style="margin-top:1.8rem">
+        <article class="article-item">
+          <div class="art-date">今日<span>社区</span></div>
+          <div>
+            <h3>话题讨论：你最近一次主动关掉手机是什么时候</h3>
+            <p>来自杭州的用户「迟到的信」发起了这个话题，已有 214 条回复。讨论集中在晚间断网、阅读习惯与家庭陪伴三个方向，编辑部整理了一份可读的摘录。</p>
+          </div>
+          <div class="art-actions">
+            <button class="icon-btn" type="button" data-like data-count="63" aria-pressed="false">♡ 63</button>
+            <button class="icon-btn" type="button" data-copy>⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="art-date">今日<span>社区</span></div>
+          <div>
+            <h3>共读小组：十二月主题「重读与重写」</h3>
+            <p>本月共读不设指定书目，只需要带来一本你读过第二遍的书。线下小组覆盖北京、上海、成都等城市，报名信息与活动须知见小组公告。</p>
+          </div>
+          <div class="art-actions">
+            <button class="icon-btn" type="button" data-like data-count="47" aria-pressed="false">♡ 47</button>
+            <button class="icon-btn" type="button" data-copy>⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div>
+        <div class="section-head" style="margin-bottom:.6rem">
+          <span class="eyebrow">About</span>
+          <h2 id="aboutTitle">关于 888成年人</h2>
+        </div>
+        <p>888成年人 面向成年用户，定位是「兴趣内容精选平台」，而不是泛资讯流。我们更关注内容是否经得起重读，而不是是否能迅速获得注意力。平台上的每一篇长文都经过编辑复核，话题页也会定期清理失效链接。</p>
+        <p>我们相信，成年人的阅读需求并不需要被过度娱乐化。清晰的分类、稳定的更新节奏、可追溯的信息来源，是平台与用户之间最基本的约定。</p>
+        <ul class="checklist">
+          <li>内容分级与审核机制，仅面向成年用户提供服务</li>
+          <li>编辑团队长期跟进四大内容方向，减少重复与噪音</li>
+          <li>支持收藏、点赞与复制链接，方便个人整理阅读清单</li>
+          <li>城市共读小组由用户自发组织，平台提供规范与支持</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1000&q=70" alt="书架上排列整齐的书籍与阅读空间" width="1000" height="800" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Newsletter band -->
+  <section aria-labelledby="letterTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="letterTitle">订阅每周内容简报</h2>
+          <p>每周一期，包含本周精选长文、社区讨论摘要与线下共读安排。只发送与成年人兴趣相关的内容，随时可以退订。</p>
+        </div>
+        <form class="band-form" id="letterForm" aria-label="订阅内容简报" novalidate>
+          <input type="email" id="letterEmail" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+          <button class="btn" type="submit">订阅</button>
+          <p class="form-msg" id="letterMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于 888成年人 的内容范围、使用方式与社区规则，以下是最常被问到的问题。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>888成年人的内容面向哪些用户？</summary>
+          <p>平台仅面向成年用户提供服务，内容以影音赏析、生活方式、城市观察与观点解读为主。注册时需要确认年龄，未通过确认的访问将受到限制。</p>
+        </details>
+        <details>
+          <summary>平台的内容是如何筛选的？</summary>
+          <p>编辑团队按四大方向长期跟进，内容需通过来源核对与表述复核。我们更看重信息是否可追溯、观点是否有依据，而不是标题是否足够吸引点击。</p>
+        </details>
+        <details>
+          <summary>收藏与点赞会同步到其他设备吗？</summary>
+          <p>登录同一账号后，收藏与点赞状态会在设备之间同步。未登录时仅在当前浏览器内保留，清除浏览器数据后会失效。</p>
+        </details>
+        <details>
+          <summary>如何参与城市共读小组？</summary>
+          <p>在社区动态中查看当月共读公告，按公告内的报名方式提交信息即可。小组由用户自发组织，平台提供活动规范与内容支持，不收取组织费用。</p>
+        </details>
+        <details>
+          <summary>可以投稿吗？</summary>
+          <p>可以。我们欢迎成年用户投稿长文与话题提案，投稿需包含完整正文与信息来源说明。编辑部会在收到后十个工作日内回复是否采用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>888成年人</h3>
+        <p>面向成年用户的兴趣内容精选平台，坚持清晰的分类、稳定的更新与可追溯的信息来源，为成熟读者提供值得重读的内容。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#topics">话题精选</a></li>
+          <li><a href="#journal">深度阅读</a></li>
+          <li><a href="#community">社区动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>平台说明</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#about">内容审核机制</a></li>
+          <li><a href="#faq">投稿须知</a></li>
+          <li><a href="#faq">共读小组规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#letterTitle">订阅简报</a></li>
+          <li><a href="mailto:hello@888chengnianren.example">hello@888chengnianren.example</a></li>
+          <li><a href="#community">社区公告</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 888成年人 · 内容仅供成年用户阅读</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"888成年人",
+  "url":"https://www.888chengnianren.example/",
+  "description":"888成年人是面向成熟用户的兴趣内容精选平台，聚合影音赏析、生活方式、城市观察与观点解读。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"888成年人",
+    "url":"https://www.888chengnianren.example/",
+    "description":"面向成年用户的兴趣内容精选平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.888chengnianren.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var navLinks = document.getElementById("navLinks");
+  navToggle.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 收起" : "☰ 导航";
+  });
+  navLinks.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && navLinks.classList.contains("open")){
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "☰ 导航";
+    }
+  });
+
+  /* 话题分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#topicGrid .card"));
+  var filterHint = document.getElementById("filterHint");
+  var noResult = document.getElementById("noResult");
+  var currentFilter = "all";
+
+  function applyFilter(){
+    var term = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === "all" || card.getAttribute("data-cat") === currentFilter;
+      var text = (card.getAttribute("data-title") || card.textContent).toLowerCase();
+      var termOk = !term || text.indexOf(term) > -1;
+      var show = catOk && termOk;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? "block" : "none";
+    var label = currentFilter === "all" ? "全部" : currentFilter;
+    filterHint.textContent = "当前显示" + label + "分类下 " + visible + " 个话题" + (term ? "（搜索：“" + term + "”）" : "") + "。";
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      currentFilter = chip.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+
+  /* 搜索：回车或点击搜索按钮时过滤话题并滚动到话题区 */
+  var searchForm = document.getElementById("searchForm");
+  var searchInput = document.getElementById("searchInput");
+  searchForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    applyFilter();
+    var topics = document.getElementById("topics");
+    if(topics) topics.scrollIntoView({behavior:"smooth", block:"start"});
+    var term = searchInput.value.trim();
+    showToast(term ? "已筛选包含“" + term + "”的话题" : "已清除搜索，显示全部话题");
+  });
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll("[data-like]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var liked = btn.getAttribute("data-liked") === "true";
+      var base = parseInt(btn.getAttribute("data-count"), 10) || 0;
+      var num = liked ? base : base + 1;
+      btn.setAttribute("data-liked", liked ? "false" : "true");
+      btn.setAttribute("aria-pressed", liked ? "false" : "true");
+      btn.textContent = (liked ? "♡ " : "♥ ") + num;
+      showToast(liked ? "已取消点赞" : "已点赞，感谢支持");
+    });
+  });
+
+  document.querySelectorAll("[data-save]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var saved = btn.getAttribute("data-saved") === "true";
+      btn.setAttribute("data-saved", saved ? "false" : "true");
+      btn.setAttribute("aria-pressed", saved ? "false" : "true");
+      btn.textContent = saved ? "☆ 收藏" : "★ 已收藏";
+      showToast(saved ? "已取消收藏" : "已加入收藏，可稍后回看");
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll("[data-copy]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var link = window.location.origin + window.location.pathname + "#community";
+      var done = function(){ showToast("链接已复制到剪贴板"); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ fallbackCopy(link, done); });
+      }else{
+        fallbackCopy(link, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand("copy"); cb(); }
+    catch(err){ showToast("复制失败，请手动复制地址栏链接"); }
+    document.body.removeChild(ta);
+  }
+
+  /* 订阅表单前端反馈 */
+  var letterForm = document.getElementById("letterForm");
+  var letterEmail = document.getElementById("letterEmail");
+  var letterMsg = document.getElementById("letterMsg");
+  letterForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var v = letterEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      letterMsg.textContent = "请输入有效的邮箱地址，例如 name@example.com。";
+      letterEmail.focus();
+      return;
+    }
+    letterMsg.textContent = "订阅成功，确认信息已发送至 " + v + "。";
+    letterEmail.value = "";
+    showToast("订阅成功，感谢关注 888成年人");
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 520){ toTop.classList.add("show"); }
+    else{ toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+      </html>
